@@ -1,0 +1,4 @@
+[dotenv@17.2.4] injecting env (6) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.4] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+ProstoCalc Node.js Backend running on http://0.0.0.0:3000
+Health Tracker tables initialized.
